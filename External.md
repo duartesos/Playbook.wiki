@@ -5,6 +5,8 @@ sudo apt update && sudo apt upgrade
 pdtm -ua
 nuclei-templates -u or nuclei -ut 
 sudo nmap --script-updatedb
+
+alias updates='sudo apt update && sudo apt upgrade -y && pdtm -ua && nuclei-templates -u && nuclei -ut && sudo nmap --script-updatedb'
 ```
 
 ### Manual Asset Enumeration (Assets, Ports, Hosts)
